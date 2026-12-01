@@ -6,6 +6,15 @@
         <description>Hanaseru update feed</description>
         <language>ja</language>
         <item>
+            <title>1.1.24</title>
+            <pubDate>Tue, 01 Dec 2026 10:58:43 +0900</pubDate>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>1.1.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/softstudio-co-jp/hanaseru-releases/releases/download/v1.1.24/Hanaseru-1.1.24.dmg" length="6432096" type="application/octet-stream" sparkle:edSignature="90tnhrGeA4FzUGRsWX7lfF6Xx0TRcnwIOd1RorrqW/CX+77Jtv6XGivMtDNedImV0RSiZ3ZGvJEfEiVIHLjxBg=="/>
+        </item>
+        <item>
             <title>1.1.23</title>
             <pubDate>Mon, 30 Nov 2026 20:28:39 +0900</pubDate>
             <sparkle:version>53</sparkle:version>
